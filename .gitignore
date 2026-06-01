@@ -1,0 +1,8 @@
+# Antigravity CLI workspace metadata
+.antigravitycli/
+
+# System and temporary files
+*~
+*.swp
+*.tmp
+.DS_Store

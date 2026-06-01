@@ -1,0 +1,51 @@
+name: Linux Audio Optimizer CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+    - name: Checkout code
+      uses: actions/checkout@v4
+
+    - name: Install dependencies
+      run: |
+        sudo apt-get update
+        sudo apt-get install -y jq shellcheck
+
+    - name: Verify JSON syntax
+      run: |
+        echo "Validating JSON presets..."
+        for file in $(find presets -name "*.json"); do
+          echo "Checking $file..."
+          jq . "$file" > /dev/null
+        done
+        echo "All JSON files are valid."
+
+    - name: Syntax check bash scripts
+      run: |
+        echo "Checking bash script syntax (bash -n)..."
+        for file in install.sh scripts/*.sh; do
+          if [ -f "$file" ]; then
+            echo "Syntax checking $file..."
+            bash -n "$file"
+          fi
+        done
+        echo "All bash scripts passed syntax check."
+
+    - name: Lint bash scripts (ShellCheck)
+      run: |
+        echo "Running ShellCheck..."
+        for file in install.sh scripts/*.sh; do
+          if [ -f "$file" ]; then
+            echo "Linting $file..."
+            shellcheck -s bash "$file"
+          fi
+        done
+        echo "ShellCheck completed successfully."

@@ -1,0 +1,46 @@
+{
+  "output": {
+    "blocklist": [],
+    "plugins_order": [
+      "equalizer#0",
+      "limiter#0"
+    ],
+    "equalizer#0": {
+      "bypass": false,
+      "input-gain": -2.0,
+      "output-gain": 0.0,
+      "left": {
+        "band0": { "frequency": 32.0, "gain": 5.0, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band1": { "frequency": 64.0, "gain": 3.5, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band2": { "frequency": 125.0, "gain": 1.0, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band3": { "frequency": 250.0, "gain": -1.0, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band4": { "frequency": 500.0, "gain": 1.0, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band5": { "frequency": 1000.0, "gain": 2.0, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band6": { "frequency": 2000.0, "gain": 2.5, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band7": { "frequency": 4000.0, "gain": 1.5, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band8": { "frequency": 8000.0, "gain": 1.0, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band9": { "frequency": 16000.0, "gain": 1.5, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false }
+      },
+      "right": {
+        "band0": { "frequency": 32.0, "gain": 5.0, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band1": { "frequency": 64.0, "gain": 3.5, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band2": { "frequency": 125.0, "gain": 1.0, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band3": { "frequency": 250.0, "gain": -1.0, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band4": { "frequency": 500.0, "gain": 1.0, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band5": { "frequency": 1000.0, "gain": 2.0, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band6": { "frequency": 2000.0, "gain": 2.5, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band7": { "frequency": 4000.0, "gain": 1.5, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band8": { "frequency": 8000.0, "gain": 1.0, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false },
+        "band9": { "frequency": 16000.0, "gain": 1.5, "q": 1.4, "type": "Bell", "mode": "RLC (BT)", "mute": false, "slope": "x1", "solo": false }
+      }
+    },
+    "limiter#0": {
+      "bypass": false,
+      "input-gain": 0.0,
+      "output-gain": 0.0,
+      "limit": -1.0,
+      "lookahead": 5.0,
+      "release": 50.0
+    }
+  }
+}
