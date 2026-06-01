@@ -88,7 +88,7 @@ EKSA_FOUND=false
 
 if [ -f "/proc/asound/cards" ]; then
     echo "Sound Cards found in /proc/asound/cards:"
-    cat /proc/asound/cards | sed 's/^/  /'
+    sed 's/^/  /' /proc/asound/cards
     if grep -qi "E900\|EKSA" /proc/asound/cards; then
         EKSA_FOUND=true
     fi
